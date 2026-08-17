@@ -190,6 +190,23 @@ td strong { color: var(--text); }
     margin: 0; border-radius: 0; border: none; box-shadow: none;
     page-break-after: always; break-after: page;
   }
+  /* Prevent a blank trailing page after the last slide */
+  .slide:last-child {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+  /* Chrome's PDF engine does not correctly clip background-clip:text —
+     the gradient bounding box renders as a visible rectangle. Use plain colors. */
+  h1.slide-title {
+    background: none;
+    -webkit-text-fill-color: #93c5fd;
+    color: #93c5fd;
+  }
+  .slide.divider h2 {
+    background: none;
+    -webkit-text-fill-color: #60a5fa;
+    color: #60a5fa;
+  }
 }
 ```
 
