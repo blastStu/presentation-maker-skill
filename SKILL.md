@@ -1,12 +1,12 @@
 ---
 name: presentation-maker-skill
-description: Creates a beautiful, self-contained HTML slide deck summarising a conversation. Use when asked to "make a presentation", "create slides", or "summarise this into a deck". Produces a single HTML file that opens in any browser and can be printed to PDF with Cmd+P. No external PDF tools required.
+description: Turn the current conversation into a single HTML slide deck. Use when asked to summarise our discussion, decisions, or conclusions as slides or a presentation. The deck opens in a browser and can be printed to PDF.
 ---
 
 # HTML Presentation Skill
 
 ## When to use
-When the user asks for a slide deck, presentation, or visual summary of a conversation or topic. This skill produces a polished, self-contained HTML file — no LaTeX, wkhtmltopdf, or other PDF tooling required.
+When the user asks for a slide deck, presentation, or visual summary of the current conversation. This skill produces a polished, self-contained HTML file — no LaTeX, wkhtmltopdf, or other PDF tooling required.
 
 If there is nothing to summarise, say so and stop.
 
